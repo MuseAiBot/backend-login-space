@@ -1,0 +1,8 @@
+{
+  "entry": "client/dist/index.html",
+  "managedCronJobs": [],
+  "name": "Super Muse",
+  "platformVersion": 31,
+  "runtime": "typescript",
+  "slug": "backend-login"
+}
