@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use backend-login-space, please cite it as below."
+type: software
+title: backend-login-space
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Super Muse backend login space (TypeScript: React client + server actions). Snapshot of the built client pl..."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/backend-login-space"
+url: "https://museaibot.github.io/backend-login-space/"
+license: MIT
+keywords:
+  - museai
+  - museaibot
