@@ -2,8 +2,6 @@
 
 # Super Muse
 
-![Backend Login Space](assets/hero.svg)
-
 
 Backup snapshot of the Muse space `backend-login`, saved **Dec 10, 2026**.
 
